@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="Contact">
+<title>Contact</title><defs>
+<radialGradient id="halo"><stop offset="0" stop-color="#bcd7ff" stop-opacity=".55"/><stop offset="1" stop-color="#bcd7ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#03050c"/><stop offset=".6" stop-color="#070d1f"/><stop offset="1" stop-color="#0b1430"/></linearGradient>
+<radialGradient id="neb1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7c3aed" stop-opacity=".32"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0ea5e9" stop-opacity=".26"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb3" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#db2777" stop-opacity=".14"/><stop offset="1" stop-color="#db2777" stop-opacity="0"/></radialGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#7dd3fc"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+<linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity=".55"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".08"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".55"/></linearGradient>
+<linearGradient id="shoot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+</defs><style>
+.tw{animation-name:tw;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.tw2{animation:tw2 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw2{0%,100%{opacity:.55}50%{opacity:1}}
+.fade{animation:fade 1.2s ease-out backwards}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.shoot{animation:shoot 9s linear infinite;opacity:0}
+@keyframes shoot{0%{transform:translate(0,0);opacity:0}2%{opacity:1}9%{transform:translate(420px,170px);opacity:0}100%{opacity:0;transform:translate(420px,170px)}}
+</style>
+<rect width="1200" height="84" fill="#03050c" opacity="0"/>
+<text x="34" y="54" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#7dd3fc" letter-spacing="3">02</text>
+<text x="74" y="55" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#f1f5ff">Contact</text>
+<linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="217" y1="0" x2="1166" y2="0"><stop offset="0" stop-color="#38bdf8" stop-opacity=".9"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".15"/></linearGradient><line x1="217" y1="44" x2="1150" y2="44" stroke="url(#ln)" stroke-width="1.4"/>
+<g transform="translate(1166,44) scale(0.55)" class="tw2" style="animation-delay:0s"><circle r="6" fill="url(#halo)"/><path d="M0,-9 L1.1,-1.1 L9,0 L1.1,1.1 L0,9 L-1.1,1.1 L-9,0 L-1.1,-1.1 Z" fill="#ffffff"/><circle r="1.6" fill="#fff"/></g>
+</svg>
