@@ -15,5 +15,6 @@
 <img src="assets/section-contact.svg" width="100%" alt="Contact" />
 
 <p align="center">
-  <a href="mailto:abdullahtalghamdi@gmail.com"><img src="assets/footer.svg" width="100%" alt="Email: abdullahtalghamdi@gmail.com" /></a>
+  <a href="mailto:abdullahtalghamdi@gmail.com"><img src="assets/contact-email.svg" width="49%" alt="Email: abdullahtalghamdi@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/abdullahjilan"><img src="assets/contact-linkedin.svg" width="49%" alt="LinkedIn: in/abdullahjilan" /></a>
 </p>
