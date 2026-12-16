@@ -8,6 +8,9 @@
   <a href="https://github.com/a-g8/hospital-appointments-db"><img src="assets/card-hospital-appointments-db.svg" width="49%" alt="hospital-appointments-db: relational MySQL database for hospital appointments and medical records" /></a>
   <a href="https://github.com/a-g8/Baserra"><img src="assets/card-baserra.svg" width="49%" alt="Baserra: AI-powered tourism assistant for people with disabilities" /></a>
 </p>
+<p align="center">
+  <a href="https://github.com/a-g8/campus-network-integration-lab"><img src="assets/card-campus-network-integration-lab.svg" width="49%" alt="campus-network-integration-lab: enterprise campus network in Cisco Packet Tracer" /></a>
+</p>
 
 <img src="assets/section-contact.svg" width="100%" alt="Contact" />
 
