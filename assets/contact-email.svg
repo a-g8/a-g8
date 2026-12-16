@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150" role="img" aria-label="Email: abdullahtalghamdi@gmail.com">
+<title>Email: abdullahtalghamdi@gmail.com</title>
+<defs>
+<radialGradient id="halo"><stop offset="0" stop-color="#bcd7ff" stop-opacity=".55"/><stop offset="1" stop-color="#bcd7ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#03050c"/><stop offset=".6" stop-color="#070d1f"/><stop offset="1" stop-color="#0b1430"/></linearGradient>
+<radialGradient id="neb1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7c3aed" stop-opacity=".32"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0ea5e9" stop-opacity=".26"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb3" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#db2777" stop-opacity=".14"/><stop offset="1" stop-color="#db2777" stop-opacity="0"/></radialGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#7dd3fc"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+<linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity=".55"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".08"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".55"/></linearGradient>
+<linearGradient id="shoot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+
+<clipPath id="clip"><rect width="600" height="150" rx="18"/></clipPath></defs>
+<style>
+.tw{animation-name:tw;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.tw2{animation:tw2 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw2{0%,100%{opacity:.55}50%{opacity:1}}
+.fade{animation:fade 1.2s ease-out backwards}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.shoot{animation:shoot 9s linear infinite;opacity:0}
+@keyframes shoot{0%{transform:translate(0,0);opacity:0}2%{opacity:1}9%{transform:translate(420px,170px);opacity:0}100%{opacity:0;transform:translate(420px,170px)}}
+</style>
+<g clip-path="url(#clip)">
+
+<rect width="600" height="150" fill="url(#sky)"/>
+<ellipse cx="520" cy="150" rx="280" ry="140" fill="url(#neb1)"/>
+<circle cx="485.8" cy="48.1" r="1.3" fill="#ffffff" class="tw" style="animation-duration:4.2s;animation-delay:1.8s"/>
+<circle cx="536.3" cy="103.3" r="1.0" fill="#cfe3ff" class="tw" style="animation-duration:5.32s;animation-delay:0.64s"/>
+<circle cx="241.9" cy="135.9" r="1.3" fill="#ffffff" class="tw" style="animation-duration:4.66s;animation-delay:3.81s"/>
+<circle cx="376.8" cy="26.8" r="1.2" fill="#ffffff" class="tw" style="animation-duration:2.96s;animation-delay:0.29s"/>
+<circle cx="220.5" cy="2.1" r="1.5" fill="#ffffff" class="tw" style="animation-duration:5.99s;animation-delay:2.11s"/>
+<circle cx="18.8" cy="73.1" r="1.5" fill="#ffffff" class="tw" style="animation-duration:2.97s;animation-delay:1.97s"/>
+<circle cx="244.5" cy="143.5" r="1.3" fill="#ffffff" class="tw" style="animation-duration:5.39s;animation-delay:4.48s"/>
+<circle cx="501.4" cy="144.3" r="1.8" fill="#ffffff" class="tw" style="animation-duration:5.55s;animation-delay:3.55s"/>
+<circle cx="484.1" cy="26.7" r="0.8" fill="#ffffff" class="tw" style="animation-duration:4.78s;animation-delay:1.31s"/>
+<circle cx="191.8" cy="11.7" r="0.8" fill="#ffffff" opacity="0.38"/>
+<circle cx="241.2" cy="22.0" r="0.7" fill="#ffffff" opacity="0.66"/>
+<circle cx="510.5" cy="97.0" r="0.7" fill="#ffffff" opacity="0.51"/>
+<circle cx="101.8" cy="128.0" r="1.2" fill="#ffffff" opacity="0.45"/>
+<circle cx="555.4" cy="145.7" r="0.6" fill="#ffffff" opacity="0.78"/>
+<circle cx="519.8" cy="98.8" r="1.5" fill="#ffffff" opacity="0.39"/>
+<circle cx="23.9" cy="73.2" r="1.5" fill="#ffffff" opacity="0.86"/>
+<circle cx="467.4" cy="131.0" r="0.9" fill="#ffe9c7" opacity="0.91"/>
+<circle cx="414.9" cy="140.2" r="0.9" fill="#ffffff" opacity="0.71"/>
+<circle cx="417.0" cy="138.9" r="0.7" fill="#cfe3ff" opacity="0.43"/>
+<circle cx="459.7" cy="22.5" r="0.7" fill="#ffffff" opacity="0.59"/>
+<circle cx="489.4" cy="127.3" r="1.5" fill="#ffffff" opacity="0.57"/>
+<circle cx="114.1" cy="13.7" r="0.5" fill="#ffffff" opacity="0.63"/>
+<circle cx="18.6" cy="89.1" r="1.0" fill="#ffe9c7" opacity="0.4"/>
+<circle cx="1.9" cy="75.1" r="0.7" fill="#ffffff" opacity="0.46"/>
+<circle cx="124.5" cy="137.1" r="0.5" fill="#ffffff" opacity="0.67"/>
+<circle cx="176.2" cy="21.3" r="1.0" fill="#cfe3ff" opacity="0.91"/>
+<circle cx="445.3" cy="121.3" r="0.8" fill="#ffffff" opacity="0.91"/>
+<circle cx="328.9" cy="120.9" r="0.6" fill="#ffffff" opacity="0.36"/>
+<circle cx="552.9" cy="60.2" r="0.6" fill="#ffffff" opacity="0.45"/>
+<circle cx="479.3" cy="27.0" r="0.6" fill="#ffffff" opacity="0.31"/>
+<circle cx="15.8" cy="30.3" r="0.8" fill="#ffe9c7" opacity="0.71"/>
+<circle cx="598.8" cy="142.8" r="0.7" fill="#ffffff" opacity="0.26"/>
+<circle cx="503.9" cy="5.3" r="0.5" fill="#ffffff" opacity="0.34"/>
+<circle cx="186.3" cy="7.4" r="0.8" fill="#ffffff" opacity="0.79"/>
+<circle cx="487.7" cy="79.1" r="0.8" fill="#ffffff" opacity="0.67"/>
+<circle cx="7.6" cy="14.4" r="0.5" fill="#ffffff" opacity="0.42"/>
+<circle cx="536.4" cy="98.3" r="0.7" fill="#ffe9c7" opacity="0.48"/>
+<circle cx="443.6" cy="139.9" r="0.9" fill="#ffffff" opacity="0.64"/>
+<circle cx="419.5" cy="133.8" r="0.8" fill="#cfe3ff" opacity="0.82"/>
+<circle cx="152.6" cy="14.9" r="0.6" fill="#cfe3ff" opacity="0.35"/>
+<g class="fade">
+<rect x="36" y="45" width="60" height="60" rx="15" fill="#7dd3fc" fill-opacity=".12" stroke="#7dd3fc" stroke-opacity=".55"/>
+<g transform="translate(53,62)" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="3" width="26" height="20" rx="3"/><path d="M1 5 L13 14 L25 5"/></g>
+<text x="120" y="68" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="4" fill="#7dd3fc">EMAIL</text>
+<text x="120" y="100" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#f4f8ff">abdullahtalghamdi@gmail.com</text>
+<g transform="translate(534,62)"><circle cx="13" cy="13" r="15" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".2"/><path d="M8 18 L18 8 M10 8 H18 V16" fill="none" stroke="#e6f0ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+
+</g>
+<rect x=".75" y=".75" width="598.5" height="148.5" rx="17.5" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+</svg>

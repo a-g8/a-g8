@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150" role="img" aria-label="Linkedin: in/abdullahjilan">
+<title>Linkedin: in/abdullahjilan</title>
+<defs>
+<radialGradient id="halo"><stop offset="0" stop-color="#bcd7ff" stop-opacity=".55"/><stop offset="1" stop-color="#bcd7ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#03050c"/><stop offset=".6" stop-color="#070d1f"/><stop offset="1" stop-color="#0b1430"/></linearGradient>
+<radialGradient id="neb1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7c3aed" stop-opacity=".32"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0ea5e9" stop-opacity=".26"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb3" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#db2777" stop-opacity=".14"/><stop offset="1" stop-color="#db2777" stop-opacity="0"/></radialGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#7dd3fc"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+<linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity=".55"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".08"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".55"/></linearGradient>
+<linearGradient id="shoot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+
+<clipPath id="clip"><rect width="600" height="150" rx="18"/></clipPath></defs>
+<style>
+.tw{animation-name:tw;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.tw2{animation:tw2 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw2{0%,100%{opacity:.55}50%{opacity:1}}
+.fade{animation:fade 1.2s ease-out backwards}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.shoot{animation:shoot 9s linear infinite;opacity:0}
+@keyframes shoot{0%{transform:translate(0,0);opacity:0}2%{opacity:1}9%{transform:translate(420px,170px);opacity:0}100%{opacity:0;transform:translate(420px,170px)}}
+</style>
+<g clip-path="url(#clip)">
+
+<rect width="600" height="150" fill="url(#sky)"/>
+<ellipse cx="80" cy="150" rx="280" ry="140" fill="url(#neb2)"/>
+<circle cx="556.8" cy="26.0" r="1.1" fill="#ffffff" class="tw" style="animation-duration:5.64s;animation-delay:1.78s"/>
+<circle cx="304.8" cy="24.2" r="1.2" fill="#ffffff" class="tw" style="animation-duration:5.53s;animation-delay:0.15s"/>
+<circle cx="282.7" cy="2.8" r="1.3" fill="#ffffff" class="tw" style="animation-duration:4.92s;animation-delay:3.59s"/>
+<circle cx="11.6" cy="59.7" r="1.2" fill="#ffffff" class="tw" style="animation-duration:4.12s;animation-delay:4.73s"/>
+<circle cx="167.8" cy="25.9" r="0.8" fill="#ffffff" class="tw" style="animation-duration:2.55s;animation-delay:1.25s"/>
+<circle cx="543.4" cy="148.3" r="1.1" fill="#ffffff" class="tw" style="animation-duration:3.7s;animation-delay:2.0s"/>
+<circle cx="493.9" cy="77.8" r="0.8999999999999999" fill="#ffe9c7" class="tw" style="animation-duration:2.91s;animation-delay:3.35s"/>
+<circle cx="594.8" cy="148.7" r="1.8" fill="#ffffff" class="tw" style="animation-duration:5.43s;animation-delay:2.03s"/>
+<circle cx="39.5" cy="138.8" r="0.9" fill="#ffffff" opacity="0.53"/>
+<circle cx="338.1" cy="25.3" r="0.5" fill="#ffffff" opacity="0.7"/>
+<circle cx="82.6" cy="4.5" r="0.9" fill="#ffffff" opacity="0.3"/>
+<circle cx="454.7" cy="25.8" r="0.9" fill="#ffe9c7" opacity="0.32"/>
+<circle cx="422.3" cy="132.5" r="0.9" fill="#cfe3ff" opacity="0.77"/>
+<circle cx="98.4" cy="129.3" r="1.2" fill="#ffe9c7" opacity="0.62"/>
+<circle cx="534.8" cy="145.3" r="0.8" fill="#ffffff" opacity="0.75"/>
+<circle cx="16.9" cy="20.3" r="1.0" fill="#cfe3ff" opacity="0.69"/>
+<circle cx="418.7" cy="147.4" r="1.0" fill="#cfe3ff" opacity="0.36"/>
+<circle cx="357.8" cy="137.1" r="1.0" fill="#ffffff" opacity="0.77"/>
+<circle cx="455.3" cy="8.8" r="0.7" fill="#ffffff" opacity="0.61"/>
+<circle cx="549.7" cy="47.3" r="1.0" fill="#ffffff" opacity="0.86"/>
+<circle cx="214.3" cy="129.3" r="0.7" fill="#d9d2ff" opacity="0.33"/>
+<circle cx="226.3" cy="26.0" r="1.0" fill="#ffffff" opacity="0.62"/>
+<circle cx="345.7" cy="136.1" r="0.9" fill="#ffffff" opacity="0.93"/>
+<circle cx="530.3" cy="37.0" r="0.8" fill="#ffe9c7" opacity="0.59"/>
+<circle cx="2.6" cy="49.4" r="1.0" fill="#ffffff" opacity="0.66"/>
+<circle cx="310.6" cy="13.1" r="0.8" fill="#ffffff" opacity="0.29"/>
+<circle cx="37.0" cy="27.6" r="0.8" fill="#ffffff" opacity="0.85"/>
+<circle cx="582.1" cy="73.9" r="0.5" fill="#ffe9c7" opacity="0.69"/>
+<circle cx="555.1" cy="5.6" r="0.8" fill="#ffffff" opacity="0.64"/>
+<circle cx="371.9" cy="28.5" r="1.2" fill="#ffffff" opacity="0.87"/>
+<circle cx="218.6" cy="29.0" r="1.5" fill="#ffffff" opacity="0.42"/>
+<circle cx="367.5" cy="123.0" r="0.5" fill="#ffffff" opacity="0.53"/>
+<circle cx="574.5" cy="74.7" r="0.6" fill="#ffffff" opacity="0.61"/>
+<circle cx="192.6" cy="14.6" r="0.9" fill="#ffffff" opacity="0.4"/>
+<circle cx="159.6" cy="14.6" r="0.6" fill="#ffe9c7" opacity="0.55"/>
+<circle cx="367.6" cy="1.7" r="0.6" fill="#cfe3ff" opacity="0.91"/>
+<circle cx="531.9" cy="79.9" r="0.6" fill="#ffffff" opacity="0.42"/>
+<circle cx="333.7" cy="146.0" r="1.2" fill="#ffffff" opacity="0.57"/>
+<circle cx="563.6" cy="129.5" r="1.5" fill="#ffffff" opacity="0.5"/>
+<g class="fade">
+<rect x="36" y="45" width="60" height="60" rx="15" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".55"/>
+<g transform="translate(53,62)" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="26" height="26" rx="5"/><path d="M7 11v8M7 7v.01M12 19v-8M12 14.5c0-2 1.3-3.5 3.3-3.5S19 12.5 19 14.5V19"/></g>
+<text x="120" y="68" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="4" fill="#a78bfa">LINKEDIN</text>
+<text x="120" y="100" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#f4f8ff">in/abdullahjilan</text>
+<g transform="translate(534,62)"><circle cx="13" cy="13" r="15" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".2"/><path d="M8 18 L18 8 M10 8 H18 V16" fill="none" stroke="#e6f0ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+
+</g>
+<rect x=".75" y=".75" width="598.5" height="148.5" rx="17.5" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+</svg>
