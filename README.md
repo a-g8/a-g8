@@ -1,0 +1,16 @@
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Abdullah Alghamdi — Computer Engineering Student at Al-Baha University" />
+</p>
+
+<img src="assets/section-projects.svg" width="100%" alt="Projects" />
+
+<p align="center">
+  <a href="https://github.com/a-g8/hospital-appointments-db"><img src="assets/card-hospital-appointments-db.svg" width="49%" alt="hospital-appointments-db: relational MySQL database for hospital appointments and medical records" /></a>
+  <a href="https://github.com/a-g8/Baserra"><img src="assets/card-baserra.svg" width="49%" alt="Baserra: AI-powered tourism assistant for people with disabilities" /></a>
+</p>
+
+<img src="assets/section-contact.svg" width="100%" alt="Contact" />
+
+<p align="center">
+  <a href="mailto:abdullahtalghamdi@gmail.com"><img src="assets/footer.svg" width="100%" alt="Email: abdullahtalghamdi@gmail.com" /></a>
+</p>
